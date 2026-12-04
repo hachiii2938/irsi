@@ -1,0 +1,61 @@
+Unity Editor version:    2022.3.62f3c1 (1623fc0bbb97)
+Branch:                  2022.3/china_unity/release
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 15.5 (Build 24F74)
+Darwin version:          24.5.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-carmenmak" at "2026-11-16T10:50:07.039642Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 51811, path: "/Applications/Unity Hub.app/Contents/Frameworks/UnityLicensingClient_V1.app/Contents/MacOS/Unity.Licensing.Client")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.16.2'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-carmenmak"
+[Licensing::IpcConnector] LicenseClient-carmenmak channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-carmenmak-2022.3.62" at "2026-11-16T10:50:07.266971Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 51870, path: "/Applications/Unity/Unity.app/Contents/Frameworks/UnityLicensingClient.app/Contents/MacOS/Unity.Licensing.Client")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.2+bdef8f5
+  Session Id:              132226eda67c4360a7d4787f6f0cb69b
+  Correlation Id:          93de31c7917b8827eeb0477904d41c87
+  External correlation Id: 6545293912916065340
+  Machine Id:              3sS1dNVpOU3r5DmlFmyh9Jyxn3Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-carmenmak-2022.3.62" (connect: 0.00s, validation: 0.01s, handshake: 0.21s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-carmenmak-2022.3.62-notifications" at "2026-11-16T10:50:07.490366Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-V4QG-GJN8-54T9-58JC-XXXX"
+Pro License: NO
+[Licensing::Client] Successfully resolved entitlement details
+Launching external process: /Applications/Unity/Unity.app/Contents/Resources/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Unity.app/Contents/MacOS/Unity
+-batchmode
+-nographics
+-quit
+-projectPath
+/Users/carmenmak/My project
+-executeMethod
+IRSI_ImportHKDeskRoomFaithful.ImportFaithful
+-logFile
+/Users/carmenmak/My project/BlenderScripts/_unity_import_faithful.log
+Successfully changed project path to: /Users/carmenmak/My project
+/Users/carmenmak/My project
+It looks like another Unity instance is running with this project open.
+
+Multiple Unity instances cannot open the same project.
+
+Project: /Users/carmenmak/My project
+Fatal Error! It looks like another Unity instance is running with this project open.
+
+Multiple Unity instances cannot open the same project.
+
+Project: /Users/carmenmak/My project
+[Package Manager] Server::Kill -- Server was shutdown

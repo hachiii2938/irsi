@@ -1,0 +1,3 @@
+00:00.411  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+Add-on not loaded: "addon", cause: No module named 'addon'
+CAMERA_VIEW_OK HK_Cam views= 1 loc= (-0.3525809049606323, 0.5846876502037048, 1.350000023841858)

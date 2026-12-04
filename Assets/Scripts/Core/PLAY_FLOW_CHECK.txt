@@ -1,0 +1,12 @@
+Manual play-through checklist (run in Unity Editor, Play mode):
+
+1) MainMenuScene: Click IRIS title -> loads CharacterSetupScene.
+   (If first-time flow differs, use TestMainMenuScene "Enter Island" or reset progress via Test menu.)
+
+2) CharacterSetupScene: Fill fields -> Next -> Complete -> loads MainIslandScene.
+
+3) MainIslandScene: WASD moves player; camera follows. Walk to BulletinBoard (cube near +X), press E -> menu opens. Walk to ActivityEntrance (-X), enter trigger -> loads ActivityAreaScene.
+
+4) ActivityAreaScene: Click "Return to Island" or Escape -> loads MainIslandScene.
+
+Editor: IRSI > Verify Build Settings (Log) confirms scene order and active build target.

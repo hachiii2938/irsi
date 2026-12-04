@@ -1,0 +1,1 @@
+Core loop: On the main island, the player explores, uses the bulletin board for menus (character setup, mood, messages), and enters the activity area; returning from the activity area continues progress on the island. Win condition: prototype — complete character setup once and freely move between island and activity area (expand with quests/collectibles later).

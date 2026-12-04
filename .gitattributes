@@ -1,0 +1,4 @@
+Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.glb filter=lfs diff=lfs merge=lfs -text
+Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx filter=lfs diff=lfs merge=lfs -text
+BlenderScripts/HK_FoldingDesk_Room.blend filter=lfs diff=lfs merge=lfs -text
+BlenderScripts/HK_FoldingDesk_Room_WithCharacter.blend filter=lfs diff=lfs merge=lfs -text

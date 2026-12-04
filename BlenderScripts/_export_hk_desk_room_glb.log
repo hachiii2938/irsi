@@ -1,0 +1,113 @@
+00:00.344  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+selected 60
+textures → /Users/carmenmak/My project/Assets/Models/HKDeskRoom/Textures
+Info: Packed 16 file(s)
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/5.1/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+18:49:18 | INFO: Starting glTF 2.0 export
+18:49:18 | INFO: Extracting primitive: HK_Door_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Xing_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Bar0_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Bar1_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Bar2_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Bar3_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Ceil_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_City_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: 圓柱體.002
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: 圓柱體.003
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_Ceil_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_End_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_Floor_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | WARNING: No quadratic light falloff node attached to emission strength property
+18:49:18 | INFO: Extracting primitive: HK_Corridor_SkirtingA_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_SkirtingB_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_Turn_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_WallA_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Corridor_WallB_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Floor_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_LowTable_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Neon1_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Neon2_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Neon3_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: 圓柱體.004
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: 圓柱體.005
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | WARNING: No quadratic light falloff node attached to emission strength property
+18:49:18 | INFO: Extracting primitive: HK_Poster_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_PosterF_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_Radio_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WallBack_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WallLeft_Mesh.001
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WallRight_Lintel_Mesh.001
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WallRight_N_Mesh.001
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WallRight_S_Mesh.001
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WinFrame_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: HK_WinGlass_Mesh
+18:49:18 | INFO: Primitives created: 1
+18:49:18 | INFO: Extracting primitive: tripo_mesh_f6aa7f67
+18:49:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+18:49:19 | INFO: Primitives created: 1
+18:49:19 | INFO: Extracting primitive: tripo_mesh_f2f7f22d
+18:49:20 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+18:49:20 | INFO: Primitives created: 1
+18:49:20 | INFO: Extracting primitive: Mesh_2
+18:49:21 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+18:49:21 | INFO: Primitives created: 1
+18:49:21 | INFO: Extracting primitive: Mesh_0
+18:49:22 | INFO: Primitives created: 1
+18:49:22 | INFO: Extracting primitive: Mesh_1
+18:49:22 | INFO: Primitives created: 1
+18:49:22 | INFO: Extracting primitive: Mesh_14.001
+18:49:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+18:49:26 | INFO: Primitives created: 1
+18:49:26 | INFO: Extracting primitive: Mesh_9
+18:49:26 | INFO: Primitives created: 1
+18:49:27 | INFO: Extracting primitive: Mesh_8
+18:49:27 | INFO: Primitives created: 1
+18:49:27 | INFO: Extracting primitive: Mesh_7
+18:49:27 | INFO: Primitives created: 1
+18:49:27 | INFO: Extracting primitive: Mesh_13
+18:49:27 | INFO: Primitives created: 1
+18:49:27 | INFO: Extracting primitive: Mesh_4
+18:49:27 | INFO: Primitives created: 1
+18:49:27 | INFO: Extracting primitive: Mesh_1.001
+18:49:27 | INFO: Primitives created: 1
+18:49:27 | INFO: Finished glTF 2.0 export in 9.578434944152832 s
+
+EXPORT_OK /Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.glb size 231978972
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit
+Error: Not freed memory blocks: 528, total unfreed memory 0.223236 MB

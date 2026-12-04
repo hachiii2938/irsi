@@ -1,0 +1,14 @@
+00:00.383  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+Add-on not loaded: "addon", cause: No module named 'addon'
+DeskFold keys OK on DeskHingePivot
+selected 79 collection objs (+ hierarchy)
+textures → /Users/carmenmak/My project/Assets/Models/HKDeskRoom/Textures
+資訊: 未有打包新檔案
+
+FBX export starting... '/Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx'
+export finished in 0.0803 sec.
+exported /Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx size 209948
+EXPORT_OK /Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

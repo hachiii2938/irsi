@@ -1,0 +1,18 @@
+00:01.843  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_open.png'
+00:02.947  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_closed.png'
+00:04.032  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_mid.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+Anim keys: [(1, 0.0), (40, 1.5707963267948966), (80, 0.0)]
+frame 1 flap.matrix_world.translation= <Vector (0.9500, -0.9100, 0.6025)>
+frame 1 hinge.rot= (0.0, 0.0, 0.0)
+frame 40 flap.matrix_world.translation= <Vector (0.9500, -1.1775, 0.9150)>
+frame 40 hinge.rot= (1.5707963705062866, 0.0, 0.0)
+Scene_HKDeskRoom OK — play frames 1..80 for DeskFold
+rendered open
+rendered closed
+rendered mid
+資訊: 已儲存為「HK_FoldingDesk_Room.blend」
+VERIFY_OK
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

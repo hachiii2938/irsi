@@ -1,0 +1,55 @@
+00:00.688  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+Traceback (most recent call last):
+  File "/Users/carmenmak/My project/BlenderScripts/_launch_hk_desk_room.py", line 62, in <module>
+    start_mcp()
+    ~~~~~~~~~^^
+  File "/Users/carmenmak/My project/BlenderScripts/_launch_hk_desk_room.py", line 23, in start_mcp
+    enable_mcp()
+    ~~~~~~~~~~^^
+  File "/Users/carmenmak/My project/BlenderScripts/_launch_hk_desk_room.py", line 12, in enable_mcp
+    for mod_name, _ in addon_utils.modules():
+        ^^^^^^^^^^^
+TypeError: cannot unpack non-iterable module object
+BlenderMCP addon registered
+Traceback (most recent call last):
+  File "/Applications/Blender.app/Contents/Resources/5.1/scripts/modules/addon_utils.py", line 391, in enable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "/Users/carmenmak/Library/Application Support/Blender/5.1/scripts/addons/addon.py", line 7218, in unregister
+    bpy.utils.unregister_class(BLENDERMCP_PT_Panel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+BlenderMCP addon registered
+register_class(...):
+資訊: 面板類別註冊： 'BLENDERMCP_PT_Panel', bl_idname 'BLENDERMCP_PT_Panel' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_SetFreeTrialHyper3DAPIKey', bl_idname 'blendermcp.set_hyper3d_free_trial_api_key' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_StartServer', bl_idname 'blendermcp.start_server' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_StopServer', bl_idname 'blendermcp.stop_server' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_OpenTerms', bl_idname 'blendermcp.open_terms' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_CheckAddonUpdate', bl_idname 'blendermcp.check_addon_update' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_UpdateAddon', bl_idname 'blendermcp.update_addon' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_PremiumActivate', bl_idname 'blendermcp.premium_activate' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_PremiumDeactivate', bl_idname 'blendermcp.premium_deactivate' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_PremiumRefresh', bl_idname 'blendermcp.premium_refresh' has been registered before, unregistering previous
+register_class(...):
+資訊: Registering operator class: 'BLENDERMCP_OT_PremiumOpenAccount', bl_idname 'blendermcp.premium_open_account' has been registered before, unregistering previous
+BlenderMCP addon registered
+enabled blender_mcp
+Exception in module unregister(): /Users/carmenmak/Library/Application Support/Blender/5.1/scripts/addons/addon.py
+enabled addon
+Server thread started
+BlenderMCP server started on localhost:9876
+MCP started
+Scene_HKDeskRoom built. Desk fold anim 'DeskFold' frames 1..80 (open→closed→open).
+資訊: 已儲存為「HK_FoldingDesk_Room.blend」
+Saved /Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend
+LAUNCH_OK mcp= True

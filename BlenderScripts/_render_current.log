@@ -1,0 +1,7 @@
+00:00.349  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:02.516  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/iso_camera_current.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+RENDER_OK /Users/carmenmak/My project/BlenderScripts/_verify/iso_camera_current.png cam= HK_Cam loc= (0.4000000059604645, 1.7999999523162842, 1.350000023841858) frame= 20
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

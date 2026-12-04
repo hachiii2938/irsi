@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 8102cb11aa78845278c5826757268f6b
+  - enabled: 1
+    path: Assets/Scenes/TestMainMenuScene.unity
+    guid: fdea153c9a9e14c0da07cc7c944e9c7d
+  - enabled: 1
+    path: Assets/Scenes/CharacterSetupScene.unity
+    guid: c1b814b512ed04f8ebeee37dfc2e2cc1
+  - enabled: 1
+    path: Assets/Scenes/MainIslandScene.unity
+    guid: d12b811405f7b410487204b57bf9c1e1
+  - enabled: 1
+    path: Assets/Scenes/ActivityAreaScene.unity
+    guid: 957d41386a8834cbfb19b6b444d177c7
+  - enabled: 1
+    path: Assets/Scenes/Island1SchoolExterior.unity
+    guid: a841d19ac419b47809aa582070d9f150
+  - enabled: 1
+    path: Assets/Scenes/Island2HomeExterior.unity
+    guid: 80624a8ffd47547e895f94ed630e9ea2
+  - enabled: 1
+    path: Assets/Scenes/Island3CityExterior.unity
+    guid: 0c31fd0d3aec2451181cc59c9b6d4db0
+  - enabled: 1
+    path: Assets/Scenes/Interior_AffirmationHall.unity
+    guid: a4a5f59e3dd604b8e9a3ce985d060433
+  - enabled: 1
+    path: Assets/Scenes/Interior_QuietLounge.unity
+    guid: 45389d781d4d34c42acdba2c62269256
+  - enabled: 1
+    path: Assets/Scenes/Interior_PlayerHome.unity
+    guid: 4e931ff2200d149d1ad4ec5e5c1c1cdf
+  - enabled: 1
+    path: Assets/Scenes/Interior_SafePavilion.unity
+    guid: 97819955bc33144cf872eba96ff52fcc
+  - enabled: 1
+    path: Assets/Scenes/Interior_BottlePier.unity
+    guid: dd0ca18f0d9fa4ab7b58f5f6ff79ee75
+  m_BuildProfiles: []
+  m_configObjects: {}
+  m_SlimFeaturesWeixinMiniGame:
+    ACLDecompression: 0
+    AllocateOverhead: 1
+    DecompressASTC: 0
+    DecompressDXT: 0
+    DecompressETC: 1
+    FreeTypeSfntPng: 1
+    LightProbe: 2
+    RootMotion: 0
+    UseStringInternPool: 2

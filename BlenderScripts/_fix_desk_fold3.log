@@ -1,0 +1,38 @@
+00:00.293  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:09.547  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png'
+00:14.353  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png'
+old desk bbox mn (0.494, -1.595, 0.0) mx (1.306, -0.527, 0.95)
+FBX version: 7400
+imported 17 ['tripo_part_0', 'tripo_part_1', 'tripo_part_16', 'tripo_part_2.001', 'tripo_part_25', 'tripo_part_26', 'tripo_part_29', 'tripo_part_34', 'tripo_part_35', 'tripo_part_39', 'tripo_part_4', 'tripo_part_42', 'tripo_part_45', 'tripo_part_47', 'tripo_part_6', 'tripo_part_7']
+new desk bbox mn (0.494, -1.447, 0.0) mx (1.306, -0.675, 0.907)
+desk meshes 16
+  tripo_part_0 verts 158759 size (0.519, 0.772, 0.15) center (1.029, -1.061, 0.6)
+  tripo_part_1 verts 99404 size (0.171, 0.762, 0.338) center (1.221, -1.056, 0.721)
+  tripo_part_16 verts 12706 size (0.171, 0.016, 0.309) center (1.221, -1.439, 0.703)
+  tripo_part_2.001 verts 75956 size (0.151, 0.772, 0.311) center (1.225, -1.061, 0.751)
+  tripo_part_25 verts 11903 size (0.152, 0.011, 0.149) center (1.121, -1.426, 0.629)
+  tripo_part_26 verts 11906 size (0.01, 0.74, 0.019) center (1.29, -1.061, 0.666)
+  tripo_part_29 verts 6444 size (0.149, 0.025, 0.127) center (1.098, -1.422, 0.613)
+  tripo_part_34 verts 4011 size (0.121, 0.014, 0.015) center (1.131, -1.402, 0.559)
+  tripo_part_35 verts 3997 size (0.121, 0.014, 0.015) center (1.131, -0.72, 0.559)
+  tripo_part_39 verts 3133 size (0.002, 0.735, 0.032) center (1.285, -1.064, 0.654)
+  tripo_part_4 verts 32497 size (0.18, 0.772, 0.022) center (1.216, -1.061, 0.55)
+  tripo_part_42 verts 2416 size (0.125, 0.033, 0.057) center (1.237, -1.43, 0.878)
+  tripo_part_45 verts 2050 size (0.126, 0.016, 0.065) center (1.237, -0.683, 0.871)
+  tripo_part_47 verts 389896 size (0.409, 0.44, 0.547) center (0.698, -1.062, 0.273)
+  tripo_part_6 verts 37104 size (0.112, 0.74, 0.019) center (1.236, -1.061, 0.828)
+  tripo_part_7 verts 45076 size (0.015, 0.739, 0.119) center (1.233, -1.061, 0.617)
+FLAP tripo_part_0 flat 0.194 size (0.519, 0.772, 0.15)
+cabinet body center (1.091, -1.154, 0.612)
+hinge (1.2881, -1.061, 0.6749)
+flap center local (-0.2594, -0.0, -0.0748)
+fold axis Y* 1.0
+open flap z 0.6 closed flap z 0.934 cab z 0.273
+SETUP_OK flap= Imp_DeskFlap hinge= Imp_DeskHinge parts 16
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png
+Info: Saved "HK_FoldingDesk_Room.blend"
+SAVED
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

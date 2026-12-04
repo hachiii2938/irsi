@@ -1,0 +1,10 @@
+00:00.516  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:02.630  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/door_corridor_open.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+Door opened on DoorHinge, rot_z=-95deg
+資訊: 已儲存「HK_FoldingDesk_Room.blend」
+PATCH_OK door open + corridor
+PREVIEW /Users/carmenmak/My project/BlenderScripts/_verify/door_corridor_open.png
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

@@ -1,0 +1,5 @@
+00:00.442  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+  File "<string>", line 1
+    import bpy; bpy.context.scene.frame_set(1)\ntry:\n import addon_utils; addon_utils.enable('blender_mcp', default_set=True, persistent=True)\n bpy.ops.blendermcp.start_server()\n print('MCP_ON')\nexcept Exception as e:\n print('MCP_FAIL', e)
+                                               ^
+SyntaxError: unexpected character after line continuation character

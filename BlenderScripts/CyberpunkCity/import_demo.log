@@ -1,0 +1,25 @@
+=== Cyberpunk demo import start ===
+layout instances: 3262
+unique fbx to import: 230
+imported templates 20/230
+imported templates 40/230
+imported templates 60/230
+imported templates 80/230
+imported templates 100/230
+imported templates 120/230
+imported templates 140/230
+imported templates 160/230
+imported templates 180/230
+imported templates 200/230
+imported templates 220/230
+placing instances...
+placed 500/3262
+placed 1000/3262
+placed 1500/3262
+placed 2000/3262
+placed 2500/3262
+placed 3000/3262
+island bounds <Vector (-25.7013, -30.8619, -27.2213)> .. <Vector (27.8278, 22.3470, 89.4216)>
+root placed at <Vector (77.8278, -4.2575, -27.1713)>
+saved /Users/carmenmak/My project/BlenderScripts/CyberpunkCity/islands_work.blend
+done placed=3262 failed=0

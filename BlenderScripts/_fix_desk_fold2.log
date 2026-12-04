@@ -1,0 +1,30 @@
+00:00.362  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:09.507  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png'
+00:14.310  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png'
+rejoining previous split into Imp_DeskUpper
+islands 15 top sizes [158759, 99404, 75956, 45076, 37104, 32497, 12706, 11906, 11903, 6444]
+cand n= 158759 flat 0.193 z 0.629 size (0.811, 0.548, 0.157) area 0.445
+cand n= 99404 flat 0.444 z 0.755 size (0.799, 0.179, 0.354) area 0.143
+  reject: shallow Y (shelf)
+cand n= 75956 flat 0.404 z 0.787 size (0.808, 0.163, 0.326) area 0.132
+  reject: shallow Y (shelf)
+cand n= 45076 flat 0.161 z 0.646 size (0.774, 0.02, 0.124) area 0.016
+  reject: shallow Y (shelf)
+cand n= 37104 flat 0.025 z 0.868 size (0.776, 0.12, 0.02) area 0.093
+  reject: shallow Y (shelf)
+cand n= 32497 flat 0.029 z 0.576 size (0.81, 0.193, 0.023) area 0.156
+  reject: shallow Y (shelf)
+PICKED flap island n= 158759 size (0.811, 0.548, 0.157)
+flap verts 158759 size (0.811, 0.548, 0.157) mn (0.495, -1.576, 0.55) mx (1.306, -1.027, 0.707)
+upper verts 348603
+hinge (0.9006, -1.0274, 0.7071)
+flap center local (0.0, -0.2742, -0.0783)
+fold axis X* -1.0
+SETUP_OK flap= Imp_DeskFlap verts 158759
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png
+Info: Saved "HK_FoldingDesk_Room.blend"
+SAVED
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

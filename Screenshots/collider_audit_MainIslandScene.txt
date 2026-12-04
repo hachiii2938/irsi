@@ -1,0 +1,9 @@
+=== Collider audit: MainIslandScene ===
+[COL] Player | CharacterController | min=(-0.4,-0.90,-0.4) max=(0.4,3.10,0.4) sizeY=4.00
+[COL] BulletinBoard | BoxCollider | min=(3.4,-1.00,20.5) max=(5.4,1.00,20.7) sizeY=2.00
+[COL] BlenderMainIsland/TailorShop_Building | MeshCollider | min=(-11.2,-1.68,-28.6) max=(14.1,18.99,-3.4) sizeY=20.67
+[COL] BlenderMainIsland/Portal_Gold | MeshCollider | min=(-32.6,-1.42,5.6) max=(-19.2,15.00,20.6) sizeY=16.42
+[COL] BlenderMainIsland/Portal_Cyan | MeshCollider | min=(22.1,-1.42,5.6) max=(35.5,15.00,20.6) sizeY=16.42
+[COL] WalkSurface_MainIsland | BoxCollider | min=(-28.6,-1.50,-21.7) max=(31.5,-1.00,16.3) sizeY=0.50
+[COL] BlenderMainIsland/Portal_Pink | MeshCollider | min=(-32.6,-1.42,-26.0) max=(-19.2,15.00,-11.0) sizeY=16.42
+total blocking colliders: 7

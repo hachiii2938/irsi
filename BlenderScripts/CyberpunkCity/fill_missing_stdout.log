@@ -1,0 +1,838 @@
+00:00.574  blend            | Read blend: "/Users/carmenmak/Downloads/islands.blend"
+/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/fill_missing_into_islands.py:64: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+BlenderMCP addon registered
+Reloading external rigs...
+Reloading external metarigs...
+Update armature presets...
+=== fill missing start ===
+emission material updated
+reapplied mat to demo children=3262
+FBX version: 7400
+demo missing placed=1 failed=0
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+FBX version: 7300
+warning layer b'Materials' mapping type unsupported: b'NoMappingInformation'
+warning b'Normals' '' missing data
+overview placed=282 failed=0
+overview root at <Vector (577.8278, -4.2575, 40.1423)>
+資訊: 已儲存為「islands.blend」
+資訊: 已儲存為「islands_work.blend」
+saved /Users/carmenmak/Downloads/islands.blend
+=== fill missing done ===
+BlenderMCP addon unregistered
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

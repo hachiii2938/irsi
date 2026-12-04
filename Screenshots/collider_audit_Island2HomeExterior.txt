@@ -1,0 +1,11 @@
+=== Collider audit: Island2HomeExterior ===
+[COL] Player | CharacterController | min=(-0.4,0.00,-0.4) max=(0.4,4.00,0.4) sizeY=4.00
+[COL] BlenderIsland2/I2_Root/Portal_I2_Gold | MeshCollider | min=(41.6,42.39,-35.6) max=(50.8,52.76,-26.3) sizeY=10.37
+[COL] BlenderIsland2/I2_Root/I2_Platform | MeshCollider | min=(37.0,21.95,-69.3) max=(85.6,42.72,-20.8) sizeY=20.77
+[COL] BlenderIsland2/I2_Root/Food_Stall | MeshCollider | min=(76.1,42.82,-45.5) max=(82.0,48.69,-38.6) sizeY=5.87
+[COL] BlenderIsland2/I2_Root/Building_Teal | MeshCollider | min=(67.1,42.72,-60.8) max=(78.0,67.46,-51.5) sizeY=24.73
+[COL] BlenderIsland2/I2_Root/Building_Blue | MeshCollider | min=(45.3,42.72,-60.8) max=(55.2,68.81,-51.5) sizeY=26.08
+[COL] BlenderIsland2/I2_Root/Building_Beige | MeshCollider | min=(56.0,42.72,-61.4) max=(66.6,75.55,-49.1) sizeY=32.83
+[COL] BlenderIsland2/I2_Root/Portal_I2_Pink | MeshCollider | min=(37.7,42.39,-48.0) max=(45.9,52.76,-38.6) sizeY=10.37
+[COL] BlenderIsland2/I2_Root/Portal_I2_Cyan | MeshCollider | min=(70.9,42.39,-35.3) max=(80.4,52.76,-26.1) sizeY=10.37
+total blocking colliders: 9

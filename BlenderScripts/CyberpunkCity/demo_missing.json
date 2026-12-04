@@ -1,0 +1,26 @@
+{
+  "count": 1,
+  "instances": [
+    {
+      "name": "SkySphere",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SkySphere.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Meshes/SkySphere.fbx",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1000.0,
+        1000.0,
+        1000.0
+      ]
+    }
+  ]
+}

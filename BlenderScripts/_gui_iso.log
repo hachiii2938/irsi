@@ -1,0 +1,5 @@
+00:00.464  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:01.512  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/iso_camera.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+資訊: 已儲存「HK_FoldingDesk_Room.blend」
+ISO_CAM_OK <Vector (5.5007, 3.5966, 5.1688)> (0.9553234577178955, -5.744960063225335e-08, 2.181661605834961) ortho 6.199999809265137

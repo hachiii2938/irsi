@@ -1,0 +1,9 @@
+00:00.348  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:02.079  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/door_corridor_open.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+資訊: 已儲存「HK_FoldingDesk_Room.blend」
+DOOR_VERIFY_OK
+objs ['DoorHinge', 'HK_Corridor_Ceil', 'HK_Corridor_End', 'HK_Corridor_Floor', 'HK_Corridor_Light', 'HK_Corridor_SkirtingA', 'HK_Corridor_SkirtingB', 'HK_Corridor_Turn', 'HK_Corridor_WallA', 'HK_Corridor_WallB', 'HK_Door', 'HK_DoorFrame_L', 'HK_DoorFrame_R', 'HK_DoorFrame_T', 'HK_DoorVerifyCam', 'HK_WallLeft_Lintel', 'HK_WallLeft_N', 'HK_WallLeft_S']
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

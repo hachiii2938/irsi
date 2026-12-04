@@ -1,0 +1,710 @@
+fileFormatVersion: 2
+guid: XClMtH6tUXMDxxUfb/QRdW06lu1H0nqgqWr50Cj+lbl+/SEK8E5Pymk=
+ModelImporter:
+  serializedVersion: 22361
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    aCLCompressionLevel: 3
+    aCLCurvePrecision: 0.01
+    aCLFastSampleMode: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+    tuanjieGIEnable: 0
+    tuanjieGIGenSDFFactor: 1
+    tuanjieGIGenSDFBias: 0.25
+    tuanjieGIDoubleSidedMode: 0
+    tuanjieGIGenFacetNums: 12
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    totalVerticesCount: 6816
+    totalTrianglesCount: 3660
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  virtualGeometry:
+    virtualGeometry: 0
+    hasBoneWeight: 0
+    useTransparent: 0
+    setVGForeachMesh: 0
+    isFirstUse: 1
+    virtualGeometrySettings:
+      generateGeometryBuffer: 0
+      surfaceCompensation: 0
+      allMeshUse: 1
+      ignoreSimpleMesh: 0
+      transformScaleState: 0
+      isPossibleOverflow: 0
+    virtualGeometryPlatformSettings: []
+    selectedVGMeshes:
+    - index: 0
+      meshName: Prop_CokeCrate_00
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Prop_CokeCrate_00_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Prop_CokeCrate_00_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Prop_CokeCrate_00_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Prop_CokeCrate_00_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Prop_CokeCrate_00_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Prop_CokeCrate_00_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Prop_CokeCrate_00_Cap_00
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Prop_CokeCrate_00_Cap_01
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Prop_CokeCrate_00_Cap_02
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Prop_CokeCrate_00_Cap_03
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: Prop_CokeCrate_00_Cap_04
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: Prop_CokeCrate_00_Cap_05
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: "\u7ACB\u65B9\u9AD4"
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: "\u7ACB\u65B9\u9AD4.001"
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: "\u7ACB\u65B9\u9AD4.002"
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: "\u7ACB\u65B9\u9AD4.003"
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: "\u7ACB\u65B9\u9AD4.004"
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: "\u7ACB\u65B9\u9AD4.005"
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: "\u7ACB\u65B9\u9AD4.006"
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: "\u7ACB\u65B9\u9AD4.007"
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: Prop_CokeCrate_01
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: Prop_CokeCrate_01_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: Prop_CokeCrate_01_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: Prop_CokeCrate_01_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: Prop_CokeCrate_01_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: Prop_CokeCrate_01_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: Prop_CokeCrate_01_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: Prop_CokeCrate_01_Cap_00
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: Prop_CokeCrate_01_Cap_01
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: Prop_CokeCrate_01_Cap_02
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: Prop_CokeCrate_01_Cap_03
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: Prop_CokeCrate_01_Cap_04
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: Prop_CokeCrate_01_Cap_05
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: "\u7ACB\u65B9\u9AD4.008"
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: "\u7ACB\u65B9\u9AD4.009"
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: "\u7ACB\u65B9\u9AD4.010"
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: "\u7ACB\u65B9\u9AD4.011"
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: "\u7ACB\u65B9\u9AD4.012"
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: "\u7ACB\u65B9\u9AD4.013"
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: "\u7ACB\u65B9\u9AD4.014"
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: "\u7ACB\u65B9\u9AD4.015"
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: Prop_CokeCrate_02
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: Prop_CokeCrate_02_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 44
+      meshName: Prop_CokeCrate_02_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 45
+      meshName: Prop_CokeCrate_02_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 46
+      meshName: Prop_CokeCrate_02_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 47
+      meshName: Prop_CokeCrate_02_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 48
+      meshName: Prop_CokeCrate_02_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 49
+      meshName: Prop_CokeCrate_02_Cap_00
+      meshGeometryBuffer: 0
+    - index: 50
+      meshName: Prop_CokeCrate_02_Cap_01
+      meshGeometryBuffer: 0
+    - index: 51
+      meshName: Prop_CokeCrate_02_Cap_02
+      meshGeometryBuffer: 0
+    - index: 52
+      meshName: Prop_CokeCrate_02_Cap_03
+      meshGeometryBuffer: 0
+    - index: 53
+      meshName: Prop_CokeCrate_02_Cap_04
+      meshGeometryBuffer: 0
+    - index: 54
+      meshName: Prop_CokeCrate_02_Cap_05
+      meshGeometryBuffer: 0
+    - index: 55
+      meshName: "\u7ACB\u65B9\u9AD4.016"
+      meshGeometryBuffer: 0
+    - index: 56
+      meshName: "\u7ACB\u65B9\u9AD4.017"
+      meshGeometryBuffer: 0
+    - index: 57
+      meshName: "\u7ACB\u65B9\u9AD4.018"
+      meshGeometryBuffer: 0
+    - index: 58
+      meshName: "\u7ACB\u65B9\u9AD4.019"
+      meshGeometryBuffer: 0
+    - index: 59
+      meshName: "\u7ACB\u65B9\u9AD4.020"
+      meshGeometryBuffer: 0
+    - index: 60
+      meshName: "\u7ACB\u65B9\u9AD4.021"
+      meshGeometryBuffer: 0
+    - index: 61
+      meshName: "\u7ACB\u65B9\u9AD4.022"
+      meshGeometryBuffer: 0
+    - index: 62
+      meshName: "\u7ACB\u65B9\u9AD4.023"
+      meshGeometryBuffer: 0
+    - index: 63
+      meshName: Prop_CokeCrate_03
+      meshGeometryBuffer: 0
+    - index: 64
+      meshName: Prop_CokeCrate_03_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 65
+      meshName: Prop_CokeCrate_03_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 66
+      meshName: Prop_CokeCrate_03_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 67
+      meshName: Prop_CokeCrate_03_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 68
+      meshName: Prop_CokeCrate_03_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 69
+      meshName: Prop_CokeCrate_03_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 70
+      meshName: Prop_CokeCrate_03_Cap_00
+      meshGeometryBuffer: 0
+    - index: 71
+      meshName: Prop_CokeCrate_03_Cap_01
+      meshGeometryBuffer: 0
+    - index: 72
+      meshName: Prop_CokeCrate_03_Cap_02
+      meshGeometryBuffer: 0
+    - index: 73
+      meshName: Prop_CokeCrate_03_Cap_03
+      meshGeometryBuffer: 0
+    - index: 74
+      meshName: Prop_CokeCrate_03_Cap_04
+      meshGeometryBuffer: 0
+    - index: 75
+      meshName: Prop_CokeCrate_03_Cap_05
+      meshGeometryBuffer: 0
+    - index: 76
+      meshName: "\u7ACB\u65B9\u9AD4.024"
+      meshGeometryBuffer: 0
+    - index: 77
+      meshName: "\u7ACB\u65B9\u9AD4.025"
+      meshGeometryBuffer: 0
+    - index: 78
+      meshName: "\u7ACB\u65B9\u9AD4.026"
+      meshGeometryBuffer: 0
+    - index: 79
+      meshName: "\u7ACB\u65B9\u9AD4.027"
+      meshGeometryBuffer: 0
+    - index: 80
+      meshName: "\u7ACB\u65B9\u9AD4.028"
+      meshGeometryBuffer: 0
+    - index: 81
+      meshName: "\u7ACB\u65B9\u9AD4.029"
+      meshGeometryBuffer: 0
+    - index: 82
+      meshName: "\u7ACB\u65B9\u9AD4.030"
+      meshGeometryBuffer: 0
+    - index: 83
+      meshName: "\u7ACB\u65B9\u9AD4.031"
+      meshGeometryBuffer: 0
+    - index: 84
+      meshName: Gramo_Base
+      meshGeometryBuffer: 0
+    - index: 85
+      meshName: Gramo_Horn
+      meshGeometryBuffer: 0
+    - index: 86
+      meshName: Prop_RetroTV_Body
+      meshGeometryBuffer: 0
+    - index: 87
+      meshName: Prop_RetroTV_Antenna_0
+      meshGeometryBuffer: 0
+    - index: 88
+      meshName: Prop_RetroTV_Antenna_1
+      meshGeometryBuffer: 0
+    - index: 89
+      meshName: Prop_RetroTV_Bezel
+      meshGeometryBuffer: 0
+    - index: 90
+      meshName: Prop_RetroTV_FrontPanel
+      meshGeometryBuffer: 0
+    - index: 91
+      meshName: Prop_RetroTV_Knob_0
+      meshGeometryBuffer: 0
+    - index: 92
+      meshName: Prop_RetroTV_Knob_1
+      meshGeometryBuffer: 0
+    - index: 93
+      meshName: Prop_RetroTV_PowerBtn
+      meshGeometryBuffer: 0
+    - index: 94
+      meshName: Prop_RetroTV_Screen
+      meshGeometryBuffer: 0
+    supportVGMeshes:
+    - index: 0
+      meshName: Prop_CokeCrate_00
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Prop_CokeCrate_00_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Prop_CokeCrate_00_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Prop_CokeCrate_00_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Prop_CokeCrate_00_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Prop_CokeCrate_00_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Prop_CokeCrate_00_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Prop_CokeCrate_00_Cap_00
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Prop_CokeCrate_00_Cap_01
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Prop_CokeCrate_00_Cap_02
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Prop_CokeCrate_00_Cap_03
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: Prop_CokeCrate_00_Cap_04
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: Prop_CokeCrate_00_Cap_05
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: "\u7ACB\u65B9\u9AD4"
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: "\u7ACB\u65B9\u9AD4.001"
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: "\u7ACB\u65B9\u9AD4.002"
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: "\u7ACB\u65B9\u9AD4.003"
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: "\u7ACB\u65B9\u9AD4.004"
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: "\u7ACB\u65B9\u9AD4.005"
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: "\u7ACB\u65B9\u9AD4.006"
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: "\u7ACB\u65B9\u9AD4.007"
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: Prop_CokeCrate_01
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: Prop_CokeCrate_01_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: Prop_CokeCrate_01_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: Prop_CokeCrate_01_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: Prop_CokeCrate_01_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: Prop_CokeCrate_01_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: Prop_CokeCrate_01_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: Prop_CokeCrate_01_Cap_00
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: Prop_CokeCrate_01_Cap_01
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: Prop_CokeCrate_01_Cap_02
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: Prop_CokeCrate_01_Cap_03
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: Prop_CokeCrate_01_Cap_04
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: Prop_CokeCrate_01_Cap_05
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: "\u7ACB\u65B9\u9AD4.008"
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: "\u7ACB\u65B9\u9AD4.009"
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: "\u7ACB\u65B9\u9AD4.010"
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: "\u7ACB\u65B9\u9AD4.011"
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: "\u7ACB\u65B9\u9AD4.012"
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: "\u7ACB\u65B9\u9AD4.013"
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: "\u7ACB\u65B9\u9AD4.014"
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: "\u7ACB\u65B9\u9AD4.015"
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: Prop_CokeCrate_02
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: Prop_CokeCrate_02_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 44
+      meshName: Prop_CokeCrate_02_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 45
+      meshName: Prop_CokeCrate_02_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 46
+      meshName: Prop_CokeCrate_02_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 47
+      meshName: Prop_CokeCrate_02_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 48
+      meshName: Prop_CokeCrate_02_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 49
+      meshName: Prop_CokeCrate_02_Cap_00
+      meshGeometryBuffer: 0
+    - index: 50
+      meshName: Prop_CokeCrate_02_Cap_01
+      meshGeometryBuffer: 0
+    - index: 51
+      meshName: Prop_CokeCrate_02_Cap_02
+      meshGeometryBuffer: 0
+    - index: 52
+      meshName: Prop_CokeCrate_02_Cap_03
+      meshGeometryBuffer: 0
+    - index: 53
+      meshName: Prop_CokeCrate_02_Cap_04
+      meshGeometryBuffer: 0
+    - index: 54
+      meshName: Prop_CokeCrate_02_Cap_05
+      meshGeometryBuffer: 0
+    - index: 55
+      meshName: "\u7ACB\u65B9\u9AD4.016"
+      meshGeometryBuffer: 0
+    - index: 56
+      meshName: "\u7ACB\u65B9\u9AD4.017"
+      meshGeometryBuffer: 0
+    - index: 57
+      meshName: "\u7ACB\u65B9\u9AD4.018"
+      meshGeometryBuffer: 0
+    - index: 58
+      meshName: "\u7ACB\u65B9\u9AD4.019"
+      meshGeometryBuffer: 0
+    - index: 59
+      meshName: "\u7ACB\u65B9\u9AD4.020"
+      meshGeometryBuffer: 0
+    - index: 60
+      meshName: "\u7ACB\u65B9\u9AD4.021"
+      meshGeometryBuffer: 0
+    - index: 61
+      meshName: "\u7ACB\u65B9\u9AD4.022"
+      meshGeometryBuffer: 0
+    - index: 62
+      meshName: "\u7ACB\u65B9\u9AD4.023"
+      meshGeometryBuffer: 0
+    - index: 63
+      meshName: Prop_CokeCrate_03
+      meshGeometryBuffer: 0
+    - index: 64
+      meshName: Prop_CokeCrate_03_Bottle_00
+      meshGeometryBuffer: 0
+    - index: 65
+      meshName: Prop_CokeCrate_03_Bottle_01
+      meshGeometryBuffer: 0
+    - index: 66
+      meshName: Prop_CokeCrate_03_Bottle_02
+      meshGeometryBuffer: 0
+    - index: 67
+      meshName: Prop_CokeCrate_03_Bottle_03
+      meshGeometryBuffer: 0
+    - index: 68
+      meshName: Prop_CokeCrate_03_Bottle_04
+      meshGeometryBuffer: 0
+    - index: 69
+      meshName: Prop_CokeCrate_03_Bottle_05
+      meshGeometryBuffer: 0
+    - index: 70
+      meshName: Prop_CokeCrate_03_Cap_00
+      meshGeometryBuffer: 0
+    - index: 71
+      meshName: Prop_CokeCrate_03_Cap_01
+      meshGeometryBuffer: 0
+    - index: 72
+      meshName: Prop_CokeCrate_03_Cap_02
+      meshGeometryBuffer: 0
+    - index: 73
+      meshName: Prop_CokeCrate_03_Cap_03
+      meshGeometryBuffer: 0
+    - index: 74
+      meshName: Prop_CokeCrate_03_Cap_04
+      meshGeometryBuffer: 0
+    - index: 75
+      meshName: Prop_CokeCrate_03_Cap_05
+      meshGeometryBuffer: 0
+    - index: 76
+      meshName: "\u7ACB\u65B9\u9AD4.024"
+      meshGeometryBuffer: 0
+    - index: 77
+      meshName: "\u7ACB\u65B9\u9AD4.025"
+      meshGeometryBuffer: 0
+    - index: 78
+      meshName: "\u7ACB\u65B9\u9AD4.026"
+      meshGeometryBuffer: 0
+    - index: 79
+      meshName: "\u7ACB\u65B9\u9AD4.027"
+      meshGeometryBuffer: 0
+    - index: 80
+      meshName: "\u7ACB\u65B9\u9AD4.028"
+      meshGeometryBuffer: 0
+    - index: 81
+      meshName: "\u7ACB\u65B9\u9AD4.029"
+      meshGeometryBuffer: 0
+    - index: 82
+      meshName: "\u7ACB\u65B9\u9AD4.030"
+      meshGeometryBuffer: 0
+    - index: 83
+      meshName: "\u7ACB\u65B9\u9AD4.031"
+      meshGeometryBuffer: 0
+    - index: 84
+      meshName: Gramo_Base
+      meshGeometryBuffer: 0
+    - index: 85
+      meshName: Gramo_Horn
+      meshGeometryBuffer: 0
+    - index: 86
+      meshName: Prop_RetroTV_Body
+      meshGeometryBuffer: 0
+    - index: 87
+      meshName: Prop_RetroTV_Antenna_0
+      meshGeometryBuffer: 0
+    - index: 88
+      meshName: Prop_RetroTV_Antenna_1
+      meshGeometryBuffer: 0
+    - index: 89
+      meshName: Prop_RetroTV_Bezel
+      meshGeometryBuffer: 0
+    - index: 90
+      meshName: Prop_RetroTV_FrontPanel
+      meshGeometryBuffer: 0
+    - index: 91
+      meshName: Prop_RetroTV_Knob_0
+      meshGeometryBuffer: 0
+    - index: 92
+      meshName: Prop_RetroTV_Knob_1
+      meshGeometryBuffer: 0
+    - index: 93
+      meshName: Prop_RetroTV_PowerBtn
+      meshGeometryBuffer: 0
+    - index: 94
+      meshName: Prop_RetroTV_Screen
+      meshGeometryBuffer: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  overrideDefaultPose: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    namedPoseList:
+    - name: Default
+      skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    defaultPoseIndex: -1
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

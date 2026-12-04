@@ -1,0 +1,13 @@
+00:00.294  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+DeskFold already on Imp_DeskHinge — leave as-is
+selected 92 collection objs (+ hierarchy)
+textures → /Users/carmenmak/My project/Assets/Models/HKDeskRoom/Textures
+Info: Packed 16 file(s)
+
+FBX export starting... '/Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx'
+export finished in 7.6481 sec.
+exported /Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx size 208162652
+EXPORT_OK /Users/carmenmak/My project/Assets/Models/HKDeskRoom/HK_FoldingDesk_Room.fbx
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

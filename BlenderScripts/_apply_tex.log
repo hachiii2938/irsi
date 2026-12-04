@@ -1,0 +1,16 @@
+00:00.386  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+/Users/carmenmak/My project/BlenderScripts/_apply_textures_keep_transforms.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/Users/carmenmak/My project/BlenderScripts/_apply_textures_keep_transforms.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/Users/carmenmak/My project/BlenderScripts/_apply_textures_keep_transforms.py:79: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:03.217  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/iso_camera_textured.png'
+Add-on not loaded: "addon", cause: No module named 'addon'
+TEXTURIZED 62 meshes
+資訊: 已儲存「HK_FoldingDesk_Room.blend」
+PREVIEW /Users/carmenmak/My project/BlenderScripts/_verify/iso_camera_textured.png
+APPLY_TEXTURES_OK
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

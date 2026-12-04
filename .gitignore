@@ -1,0 +1,62 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE and regenerated project files
+.vs/
+.idea/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+ExportedObj/
+.consulo/
+
+# Crash dumps
+sysinfo.txt
+mono_crash.*
+*.stackdump
+
+# Local editor debug logs
+.cursor/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Blender autosave backups (duplicates of the .blend files)
+*.blend1
+
+# Duplicate room mesh. The scene uses the GLB; this copy has a broken guid.
+Assets/Resources/HKDeskRoom/HK_FoldingDesk_Room.fbx
+Assets/Resources/HKDeskRoom/HK_FoldingDesk_Room.fbx.meta
+
+# macOS system font. Do not redistribute. UI falls back to STHeiti / Heiti TC / PingFang TC.
+Assets/Fonts/STHeitiMedium.ttc
+Assets/Fonts/STHeitiMedium.ttc.meta
+Assets/Resources/Fonts/STHeitiMedium.ttc
+Assets/Resources/Fonts/STHeitiMedium.ttc.meta

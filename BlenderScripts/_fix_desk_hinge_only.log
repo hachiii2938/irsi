@@ -1,0 +1,18 @@
+00:00.276  blend            | Read blend: "/Users/carmenmak/My project/BlenderScripts/HK_FoldingDesk_Room.blend"
+00:05.899  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png'
+00:10.163  render           | Saved: '/Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png'
+flap mn (0.4804, -1.5834, 0.4118) mx (1.2681, -1.0616, 0.6933)
+part1 mn (0.4845, -1.5987, 0.5386) mx (1.2566, -1.4183, 0.9067)
+free_y -1.0616 hinge_y -1.4183
+hinge_loc (0.8743, -1.4183, 0.6933)
+flap center local (-0.0, 0.0958, -0.1407)
+fold axis X* 1.0
+moved 1->40 [('Imp_DeskFlap', 0.2408)]
+SETUP_OK hinge (0.8743, -1.4183, 0.6933) desk (0.9002, -1.0608, 0.0) chair (0.9485, -0.2832, 0.0)
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_open.png
+rendered /Users/carmenmak/My project/BlenderScripts/_verify/desk_fold_closed.png
+Info: Saved "HK_FoldingDesk_Room.blend"
+SAVED
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

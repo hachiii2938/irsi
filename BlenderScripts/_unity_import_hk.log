@@ -1,0 +1,61 @@
+Tuanjie Editor version:  2022.3.62t5 (dafb34cd5fa5)
+Branch:                  tuanjie/1.8/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 15.5 (Build 24F74)
+Darwin version:          24.5.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-carmenmak" at "2026-11-11T04:31:00.065363Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 14875, path: "/Applications/Tuanjie Hub.app/Contents/Frameworks/TuanjieLicensingClient_V1.app/Contents/MacOS/Tuanjie.Licensing.Client")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Successfully send message: {"messageType":"HandshakeRequest","protocolVersion":"1.12","userAgent":"TuanjieEditor/2022.3.62t5 (Macintosh; U; Intel Mac OS X 15.5; zh-Hant-HK)","externalCorrelationId":"1420697575887891348"} at 1794371460
+[Licensing::Client] Successfully receive message: {"protocolVersion":"1.12","sessionId":"9de65b42d2114fcd830d034e1fd23053","context":{"DeviceName":"CM's mac","DeviceModel":"Mac14,15","PhysicalMemoryMB":"16384","SystemLanguageISO":"zh-Hant-HK","ProcessorCount":"8","ProcessorType":"Apple M2","OperatingSystem":"Mac OS X 15.5.0","OperatingSystemNumeric":"150500","Legacy.MachineBinding1":"C16C849F-B6D3-5EC1-8F83-8E00F85757D9","Legacy.MachineBinding2":"L94LT4R62J","Legacy.MachineBinding4":null,"Legacy.MachineBinding5":"74:a6:cd:c5:1c:63","EnvironmentUser":"carmenmak","EnvironmentDomain":"192","EnvironmentHostname":"192"},"assemblyProductVersion":"1.14.0+af049b8","machineId":"3sS1dNVpOU3r5DmlFmyh9Jyxn3Q=","correlationId":"85507145a91f7e4c45abee011efbf819","responseCode":200,"responseStatus":"Handshake successful","messageType":"HandshakeResponse"} at 1794371460
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.14.0+af049b8
+  Session Id:              9de65b42d2114fcd830d034e1fd23053
+  Correlation Id:          85507145a91f7e4c45abee011efbf819
+  External correlation Id: 1420697575887891348
+  Machine Id:              3sS1dNVpOU3r5DmlFmyh9Jyxn3Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-carmenmak" (connect: 0.00s, validation: 0.01s, handshake: 0.23s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-carmenmak-notifications" at "2026-11-11T04:31:00.308132Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully send message: {"messageType":"UpdateLicenseRequest","AccessToken":"","OrgId":"","ProjectId":"","forceUpdateLicense":true} at 1794371460
+[Licensing::Client] Successfully receive message: {"responseCode":200,"responseStatus":"Licenses updated.","messageType":"UpdateLicenseResponse"} at 1794371465
+[Licensing::Client] Successfully updated license
+[Licensing::Client] Successfully send message: {"messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.legacy.pro","com.unity.editor.headless"],"packageEntitlementIds":[],"includeCustomData":false} at 1794371465
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-V4QG-GJN8-54T9-58JC-3EYJ","entitlementGroupIdHash":"50552eec0547af50936645b2ad457591de3cc1bc","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1794807064000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse"} at 1794371465
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-V4QG-GJN8-54T9-58JC-XXXX"
+Pro License: NO
+[Licensing::Client] Successfully send message: {"messageType":"EntitlementDetailsRequest","entitlementIds":["com.unity.editor.headless","com.unity.editor.ui"],"packageEntitlementIds":[],"includeCustomData":false} at 1794371465
+[Licensing::Client] Successfully receive message: {"entitlementGroups":[{"entitlementGroupId":"F4-V4QG-GJN8-54T9-58JC-3EYJ","entitlementGroupIdHash":"50552eec0547af50936645b2ad457591de3cc1bc","productName":"Unity Personal","productType":"TuanjieEditor","licenseType":"ULF","expiration":1794807064000,"matchedEntitlements":[{"entitlementId":"com.unity.editor.ui","isPackage":false,"count":1},{"entitlementId":"com.unity.editor.headless","isPackage":false,"count":1}]}],"responseCode":200,"responseStatus":"Found 1 entitlement groups and 0 free entitlements matching requested entitlement ids","messageType":"EntitlementDetailsResponse"} at 1794371465
+[Licensing::Client] Successfully resolved entitlement details
+Launching external process: /Applications/Tuanjie/Hub/Editor/2022.3.62t5/Tuanjie.app/Contents/Resources/PackageManager/Server/TuanjiePackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Tuanjie/Hub/Editor/2022.3.62t5/Tuanjie.app/Contents/MacOS/Tuanjie
+-batchmode
+-nographics
+-quit
+-projectPath
+/Users/carmenmak/My project
+-executeMethod
+IRSI_ImportHKDeskRoom.ImportIntoPlayerHome
+-logFile
+/Users/carmenmak/My project/BlenderScripts/_unity_import_hk.log
+Successfully changed project path to: /Users/carmenmak/My project
+/Users/carmenmak/My project
+It looks like another Tuanjie instance is running with this project open.
+
+Multiple Tuanjie instances cannot open the same project.
+
+Project: /Users/carmenmak/My project
+Fatal Error! It looks like another Tuanjie instance is running with this project open.
+
+Multiple Tuanjie instances cannot open the same project.
+
+Project: /Users/carmenmak/My project
+[Package Manager] Server::Kill -- Server was shutdown

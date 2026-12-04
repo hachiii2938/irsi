@@ -1,0 +1,5927 @@
+{
+  "count": 282,
+  "instances": [
+    {
+      "name": "SK_Character_10",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_10.fbx",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_01.fbx",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_12",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_12.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_12.fbx",
+      "position": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_09",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_09.fbx",
+      "position": [
+        14.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_06",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_06.fbx",
+      "position": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Plane",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Plane.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Plane.fbx",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        250.00014,
+        250.0,
+        250.00014
+      ]
+    },
+    {
+      "name": "SM_WatchTower10",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_WatchTower.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_WatchTower.fbx",
+      "position": [
+        57.099976,
+        1.300003,
+        33.300003
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_37",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_10.fbx",
+      "position": [
+        -11.0,
+        1.300003,
+        14.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_38",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_11.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_11.fbx",
+      "position": [
+        -45.0,
+        1.300003,
+        5.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_01.fbx",
+      "position": [
+        -57.5,
+        1.300003,
+        16.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_02_Base9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_02_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_02_Base.fbx",
+      "position": [
+        -50.0,
+        1.300003,
+        17.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_02_Top2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_02_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_02_Top.fbx",
+      "position": [
+        -51.5,
+        1.300003,
+        5.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_03_Base5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_03_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_03_Base.fbx",
+      "position": [
+        -40.5,
+        1.300003,
+        18.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_03_Top4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_03_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_03_Top.fbx",
+      "position": [
+        -31.0,
+        1.300003,
+        17.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_39",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_04.fbx",
+      "position": [
+        -57.5,
+        1.300003,
+        5.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_40",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_05.fbx",
+      "position": [
+        -22.5,
+        1.300003,
+        15.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_41",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_06.fbx",
+      "position": [
+        -60.0,
+        1.300003,
+        39.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        -0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_42",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_07.fbx",
+      "position": [
+        -15.5,
+        1.300003,
+        16.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_43",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_08.fbx",
+      "position": [
+        -36.5,
+        1.300003,
+        5.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_44",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_09.fbx",
+      "position": [
+        -38.0,
+        1.300003,
+        46.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_12_Base18",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_12_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_12_Base.fbx",
+      "position": [
+        -19.5,
+        1.300003,
+        3.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_12_Middle18",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_12_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_12_Middle.fbx",
+      "position": [
+        -10.5,
+        1.300003,
+        2.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_13_Base",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_13_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_13_Base.fbx",
+      "position": [
+        17.5,
+        1.300003,
+        4.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_13_Middle",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_13_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_13_Middle.fbx",
+      "position": [
+        2.0,
+        1.300003,
+        4.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_14_Base",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_14_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_14_Base.fbx",
+      "position": [
+        50.5,
+        1.300003,
+        14.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_14_Middle3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_14_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_14_Middle.fbx",
+      "position": [
+        33.0,
+        1.300003,
+        17.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_14_Top3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_14_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_14_Top.fbx",
+      "position": [
+        -12.5,
+        1.300003,
+        37.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_15_Base",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_15_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_15_Base.fbx",
+      "position": [
+        -4.0,
+        1.300003,
+        16.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_15_Middle",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_15_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_15_Middle.fbx",
+      "position": [
+        19.5,
+        1.300003,
+        15.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_15_Top",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_15_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_15_Top.fbx",
+      "position": [
+        -22.5,
+        1.300003,
+        36.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_16_Base5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_16_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_16_Base.fbx",
+      "position": [
+        17.5,
+        1.300003,
+        37.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_16_Middle6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_16_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_16_Middle.fbx",
+      "position": [
+        11.0,
+        1.300003,
+        16.000015
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_16_Top5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_16_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_16_Top.fbx",
+      "position": [
+        -2.5,
+        1.300003,
+        35.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_17_Base5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_17_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_17_Base.fbx",
+      "position": [
+        35.5,
+        1.300003,
+        35.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_17_Middle3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_17_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_17_Middle.fbx",
+      "position": [
+        46.5,
+        1.300003,
+        34.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_17_Top8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_17_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_17_Top.fbx",
+      "position": [
+        6.5,
+        1.300003,
+        36.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_18_Base6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_18_Base.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_18_Base.fbx",
+      "position": [
+        -28.0,
+        1.300003,
+        2.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_18_Middle16",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_18_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_18_Middle.fbx",
+      "position": [
+        4.0,
+        1.300003,
+        14.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Building_18_Top4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Building_18_Top.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Building_18_Top.fbx",
+      "position": [
+        26.5,
+        1.300003,
+        34.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Skyscraper_28",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Skyscraper_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Skyscraper_01.fbx",
+      "position": [
+        39.0,
+        3.800003,
+        56.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Skyscraper_29",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Skyscraper_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Skyscraper_02.fbx",
+      "position": [
+        14.0,
+        3.800003,
+        54.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Skyscraper_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Skyscraper_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Skyscraper_03.fbx",
+      "position": [
+        26.5,
+        3.800003,
+        57.000015
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Skyscraper_33",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Skyscraper_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Skyscraper_04.fbx",
+      "position": [
+        51.5,
+        3.800003,
+        57.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Tower2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Tower.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Building/SM_Tower.fbx",
+      "position": [
+        -16.0,
+        1.300003,
+        84.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Turn",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Turn.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_Turn.fbx",
+      "position": [
+        -36.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Floor_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Floor_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Floor_01.fbx",
+      "position": [
+        -36.5,
+        0.59999084,
+        -29.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Floor_5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Floor_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Floor_02.fbx",
+      "position": [
+        -41.5,
+        0.59999084,
+        -29.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Floor_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Floor_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Floor_03.fbx",
+      "position": [
+        -46.5,
+        0.59999084,
+        -29.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Corner_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Corner_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Corner_01.fbx",
+      "position": [
+        -46.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Corner_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Corner_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Corner_02.fbx",
+      "position": [
+        -41.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Floor_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Floor_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Floor_01.fbx",
+      "position": [
+        -36.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Floor_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Floor_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Floor_02.fbx",
+      "position": [
+        -31.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Floor_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Floor_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Floor_03.fbx",
+      "position": [
+        -26.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Floor_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Floor_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Floor_04.fbx",
+      "position": [
+        -21.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Middle_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Middle_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Middle_01.fbx",
+      "position": [
+        -16.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Pavement_Middle_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Pavement_Middle_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Pavement_Middle_02.fbx",
+      "position": [
+        -11.5,
+        0.59999084,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Crosswalk67",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Crosswalk.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_Crosswalk.fbx",
+      "position": [
+        -46.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Follow",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Follow.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_Follow.fbx",
+      "position": [
+        -31.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Sm_Road_Left34",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Sm_Road_Left.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/Sm_Road_Left.fbx",
+      "position": [
+        -21.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Middle13",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_Middle.fbx",
+      "position": [
+        -16.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_One_Way2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_One_Way.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_One_Way.fbx",
+      "position": [
+        -26.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Right27",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Right.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Floors/SM_Road_Right.fbx",
+      "position": [
+        -41.5,
+        0.59999084,
+        -40.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Abandoned_Market",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Abandoned_Market.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Abandoned_Market.fbx",
+      "position": [
+        -51.660522,
+        1.0,
+        -11.048569
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_37",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_01.fbx",
+      "position": [
+        2.9888306,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_38",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_02.fbx",
+      "position": [
+        5.9888306,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_39",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_03.fbx",
+      "position": [
+        8.988831,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_40",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_04.fbx",
+      "position": [
+        11.988831,
+        1.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_41",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_05.fbx",
+      "position": [
+        14.988831,
+        1.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_42",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_06.fbx",
+      "position": [
+        17.98883,
+        1.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_43",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_07.fbx",
+      "position": [
+        21.48883,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_44",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_08.fbx",
+      "position": [
+        24.98883,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_45",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_09.fbx",
+      "position": [
+        28.48883,
+        0.0,
+        -46.10739
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PizzaShop2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PizzaShop.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PizzaShop.fbx",
+      "position": [
+        -34.0,
+        1.0,
+        -12.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Market_Music9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Market_Music.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Market_Music.fbx",
+      "position": [
+        -27.5,
+        0.5,
+        -13.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Market_Gun7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Market_Gun.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Market_Gun.fbx",
+      "position": [
+        -23.5,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Market_Electronic7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Market_Electronic.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Market_Electronic.fbx",
+      "position": [
+        -17.5,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Hot_Dog7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Hot_Dog.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Hot_Dog.fbx",
+      "position": [
+        -12.0,
+        0.5,
+        -15.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_38",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_10.fbx",
+      "position": [
+        48.0,
+        6.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_39",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_11.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_11.fbx",
+      "position": [
+        45.0,
+        5.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_40",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_12.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_12.fbx",
+      "position": [
+        25.5,
+        1.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_41",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_13.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_13.fbx",
+      "position": [
+        56.5,
+        6.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_42",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_14.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_14.fbx",
+      "position": [
+        44.5,
+        0.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_43",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_15.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_15.fbx",
+      "position": [
+        37.5,
+        1.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_44",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_16.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_16.fbx",
+      "position": [
+        50.5,
+        5.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_45",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_17.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_17.fbx",
+      "position": [
+        46.5,
+        2.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_01.fbx",
+      "position": [
+        69.5,
+        0.0,
+        -25.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_46",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_02.fbx",
+      "position": [
+        63.0,
+        1.0,
+        -24.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_47",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_03.fbx",
+      "position": [
+        30.0,
+        0.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_48",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_04.fbx",
+      "position": [
+        30.5,
+        4.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_49",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_05.fbx",
+      "position": [
+        25.5,
+        4.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_50",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_06.fbx",
+      "position": [
+        28.0,
+        4.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_51",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_07.fbx",
+      "position": [
+        32.5,
+        5.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_52",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_08.fbx",
+      "position": [
+        42.5,
+        5.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Billboard_53",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Billboard_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Billboard_09.fbx",
+      "position": [
+        39.0,
+        5.0,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_ACUnit_29",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_ACUnit_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_ACUnit_01.fbx",
+      "position": [
+        14.5,
+        1.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_ACUnit_30",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_ACUnit_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_ACUnit_02.fbx",
+      "position": [
+        13.0,
+        1.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_ACUnit_31",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_ACUnit_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_ACUnit_03.fbx",
+      "position": [
+        18.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Arc2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Arc.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Arc.fbx",
+      "position": [
+        13.0,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Balcony3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Balcony.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Balcony.fbx",
+      "position": [
+        5.4956055,
+        1.5,
+        -33.6483
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrel_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrel_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrel_01.fbx",
+      "position": [
+        47.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrel_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrel_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrel_02.fbx",
+      "position": [
+        48.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_17",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_01_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_01_b.fbx",
+      "position": [
+        10.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_01_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_01_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_01_a.fbx",
+      "position": [
+        18.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_18",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_02_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_02_b.fbx",
+      "position": [
+        15.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_02_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_02_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_02_a.fbx",
+      "position": [
+        17.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_03_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_03_b.fbx",
+      "position": [
+        12.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Barrier_03_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Barrier_03_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Barrier_03_a.fbx",
+      "position": [
+        20.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_01.fbx",
+      "position": [
+        27.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_02.fbx",
+      "position": [
+        20.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_03.fbx",
+      "position": [
+        24.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_04.fbx",
+      "position": [
+        17.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_10",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_05.fbx",
+      "position": [
+        13.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bench_06",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bench_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bench_06.fbx",
+      "position": [
+        10.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bridge_End8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bridge_End.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bridge_End.fbx",
+      "position": [
+        34.5,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bridge_Middle",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bridge_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bridge_Middle.fbx",
+      "position": [
+        39.0,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_FoodShop_2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_FoodShop_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_FoodShop_01.fbx",
+      "position": [
+        -7.0,
+        0.5,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Light_Box_3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Light_Box_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Light_Box_01.fbx",
+      "position": [
+        -6.5,
+        1.0,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Light_Cylinder_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Light_Cylinder_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Light_Cylinder_01.fbx",
+      "position": [
+        -3.0,
+        3.0,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Light_Cylinder_13",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Light_Cylinder_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Light_Cylinder_02.fbx",
+      "position": [
+        -1.5,
+        2.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Light_Cylinder_14",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Light_Cylinder_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Light_Cylinder_03.fbx",
+      "position": [
+        0.0,
+        2.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Grass_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Grass_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Grass_01.fbx",
+      "position": [
+        -47.5,
+        1.0,
+        -46.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Grass_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Grass_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Grass_02.fbx",
+      "position": [
+        -46.5,
+        1.0,
+        -46.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Grass_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Grass_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Grass_03.fbx",
+      "position": [
+        -46.0,
+        1.0,
+        -46.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Manhole_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Manhole_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Manhole_02.fbx",
+      "position": [
+        -42.5,
+        0.5,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Manhole_2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Manhole_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Manhole_01.fbx",
+      "position": [
+        -44.0,
+        0.5,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Metal_Block48",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Metal_Block.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Metal_Block.fbx",
+      "position": [
+        -6.0,
+        1.0,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Metro_Entrance_Sign3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Metro_Entrance_Sign.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Metro_Entrance_Sign.fbx",
+      "position": [
+        21.0,
+        0.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Open2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Open.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Open.fbx",
+      "position": [
+        17.5,
+        4.5,
+        -27.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_OuterWall",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_OuterWall.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_OuterWall.fbx",
+      "position": [
+        0.5,
+        0.0,
+        -15.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_OuterColumn",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_OuterColumn.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_OuterColumn.fbx",
+      "position": [
+        -2.0,
+        0.0,
+        -15.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Park_Electric7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Park_Electric.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Park_Electric.fbx",
+      "position": [
+        -32.0,
+        0.5,
+        -28.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Parking_Entrance_Sign2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Parking_Entrance_Sign.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Parking_Entrance_Sign.fbx",
+      "position": [
+        11.5,
+        0.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railing_Corner15",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railing_Corner.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railing_Corner.fbx",
+      "position": [
+        -4.0,
+        1.0,
+        -37.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railing_End11",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railing_End.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railing_End.fbx",
+      "position": [
+        0.5,
+        1.0,
+        -37.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railing_Middle53",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railing_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railing_Middle.fbx",
+      "position": [
+        -0.5,
+        1.0,
+        -37.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_19",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_09.fbx",
+      "position": [
+        -40.0,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_20",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_10.fbx",
+      "position": [
+        -34.045532,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_01.fbx",
+      "position": [
+        -36.0,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_02.fbx",
+      "position": [
+        -39.5,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_03.fbx",
+      "position": [
+        -38.0,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_04.fbx",
+      "position": [
+        -38.81369,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_05.fbx",
+      "position": [
+        -41.5,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_06.fbx",
+      "position": [
+        -41.0,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_07",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_07.fbx",
+      "position": [
+        -40.5,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Rock_08",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Rock_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Rock_08.fbx",
+      "position": [
+        -37.0,
+        0.0,
+        -45.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Roof_Billboard_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Roof_Billboard_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Roof_Billboard_01.fbx",
+      "position": [
+        55.54309,
+        0.0,
+        -27.001526
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Sign_Arrow3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Sign_Arrow.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Sign_Arrow.fbx",
+      "position": [
+        17.0,
+        3.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_105",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_10.fbx",
+      "position": [
+        29.5,
+        1.0,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_106",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_01.fbx",
+      "position": [
+        43.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_02.fbx",
+      "position": [
+        44.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_107",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_03.fbx",
+      "position": [
+        43.5,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_108",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_04.fbx",
+      "position": [
+        42.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_109",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_05.fbx",
+      "position": [
+        41.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_110",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_06.fbx",
+      "position": [
+        23.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_111",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_07.fbx",
+      "position": [
+        27.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_112",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_08.fbx",
+      "position": [
+        25.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PavementBarriers_113",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PavementBarriers_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PavementBarriers_09.fbx",
+      "position": [
+        21.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PipeEnd",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PipeEnd.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PipeEnd.fbx",
+      "position": [
+        44.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PipeMiddle",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PipeMiddle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PipeMiddle.fbx",
+      "position": [
+        46.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_PipeMiddle_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_PipeMiddle_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_PipeMiddle_02.fbx",
+      "position": [
+        45.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Railing_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Railing_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Road_Railing_01.fbx",
+      "position": [
+        39.0,
+        0.5,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Railing_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Railing_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Road_Railing_02.fbx",
+      "position": [
+        36.5,
+        0.5,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Road_Railing_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Road_Railing_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Road_Railing_03.fbx",
+      "position": [
+        34.0,
+        0.5,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Stair",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Stair.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Stair.fbx",
+      "position": [
+        16.5,
+        0.5,
+        -16.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Stair_4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Stair_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Stair_02.fbx",
+      "position": [
+        3.0,
+        0.5,
+        -34.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Stair_03_b3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Stair_03_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Stair_03_b.fbx",
+      "position": [
+        21.0,
+        0.5,
+        -16.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Stair_03_a12",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Stair_03_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Stair_03_a.fbx",
+      "position": [
+        26.0,
+        0.5,
+        -16.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_01.fbx",
+      "position": [
+        31.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_02.fbx",
+      "position": [
+        34.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_03.fbx",
+      "position": [
+        38.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_04.fbx",
+      "position": [
+        41.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_05",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_05.fbx",
+      "position": [
+        46.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_06",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_06.fbx",
+      "position": [
+        43.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_07",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_07.fbx",
+      "position": [
+        49.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_08.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_08.fbx",
+      "position": [
+        58.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_09",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_09.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_09.fbx",
+      "position": [
+        54.0,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Traffic_Lamp2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Traffic_Lamp.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Traffic_Lamp.fbx",
+      "position": [
+        6.0,
+        0.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Table_33",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Table_10.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Table_10.fbx",
+      "position": [
+        61.5,
+        0.5,
+        -33.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Door",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Door.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Door.fbx",
+      "position": [
+        31.5,
+        0.5,
+        -37.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Trash2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Trash.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Trash.fbx",
+      "position": [
+        30.0,
+        3.5,
+        -12.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_VendingMachine_4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_VendingMachine_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_VendingMachine_01.fbx",
+      "position": [
+        -50.0,
+        0.5,
+        -18.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_VendingMachine_5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_VendingMachine_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_VendingMachine_02.fbx",
+      "position": [
+        -48.0,
+        0.5,
+        -18.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_TV_3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_TV_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_TV_01.fbx",
+      "position": [
+        -46.0,
+        0.5,
+        -19.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_TV_5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_TV_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_TV_02.fbx",
+      "position": [
+        -44.0,
+        0.5,
+        -19.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_TV_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_TV_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_TV_03.fbx",
+      "position": [
+        -42.0,
+        1.5,
+        -19.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Health_Machine5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Health_Machine.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Health_Machine.fbx",
+      "position": [
+        -38.5,
+        0.5,
+        -19.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Gun_Shop_Table2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Gun_Shop_Table.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Gun_Shop_Table.fbx",
+      "position": [
+        -32.5,
+        0.5,
+        -19.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Gun_Shop_Shelf3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Gun_Shop_Shelf.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Gun_Shop_Shelf.fbx",
+      "position": [
+        -29.5,
+        0.5,
+        -19.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Gun_Shop_Panel2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Gun_Shop_Panel.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Gun_Shop_Panel.fbx",
+      "position": [
+        -25.5,
+        2.5,
+        -20.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Flower_Pot_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Flower_Pot_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Flower_Pot_02.fbx",
+      "position": [
+        -28.5,
+        2.5,
+        -20.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Exit_Sign",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Exit_Sign.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Exit_Sign.fbx",
+      "position": [
+        -4.0,
+        4.5,
+        -27.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Crate_11",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Crate_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Crate_04.fbx",
+      "position": [
+        41.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Crate_12",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Crate_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Crate_01.fbx",
+      "position": [
+        44.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Crate_13",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Crate_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Crate_02.fbx",
+      "position": [
+        45.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Crate_14",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Crate_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Crate_03.fbx",
+      "position": [
+        42.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cleaning_Machine6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cleaning_Machine.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cleaning_Machine.fbx",
+      "position": [
+        -36.0,
+        0.5,
+        -20.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cloth_Shop4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cloth_Shop.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cloth_Shop.fbx",
+      "position": [
+        -21.0,
+        0.5,
+        -20.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_CardboardBox_16",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_CardboardBox_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_CardboardBox_01.fbx",
+      "position": [
+        49.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_CardboardBox_17",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_CardboardBox_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_CardboardBox_02.fbx",
+      "position": [
+        51.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_CardboardBox_18",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_CardboardBox_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_CardboardBox_03.fbx",
+      "position": [
+        50.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bottle_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bottle_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bottle_02.fbx",
+      "position": [
+        34.5,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Bottle_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Bottle_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Bottle_01.fbx",
+      "position": [
+        34.0,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Flower_Pot_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Flower_Pot_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Flower_Pot_02.fbx",
+      "position": [
+        35.0,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Flower_Pot_12",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Flower_Pot_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Flower_Pot_01.fbx",
+      "position": [
+        36.0,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Trash_Ground14",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Trash_Ground.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Trash_Ground.fbx",
+      "position": [
+        37.0,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Paint_Bucket2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Paint_Bucket.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Paint_Bucket.fbx",
+      "position": [
+        38.5,
+        0.5,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Mechanic_Tool2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Mechanic_Tool.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Mechanic_Tool.fbx",
+      "position": [
+        -17.0,
+        0.5,
+        -20.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chair_06",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chair_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chair_06.fbx",
+      "position": [
+        51.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chairs_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chairs_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chairs_01.fbx",
+      "position": [
+        52.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chairs_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chairs_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chairs_02.fbx",
+      "position": [
+        47.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chairs_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chairs_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chairs_03.fbx",
+      "position": [
+        53.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chairs_11",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chairs_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chairs_04.fbx",
+      "position": [
+        48.5,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Chairs_85",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Chairs_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Chairs_05.fbx",
+      "position": [
+        50.0,
+        0.5,
+        -36.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_TelephoneBooth4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_TelephoneBooth.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_TelephoneBooth.fbx",
+      "position": [
+        -52.5,
+        0.5,
+        -18.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Gun_Shop_Chair4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Gun_Shop_Chair.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Gun_Shop_Chair.fbx",
+      "position": [
+        54.5,
+        0.5,
+        -36.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Interior_Sign3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Interior_Sign.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Interior_Sign.fbx",
+      "position": [
+        21.5,
+        2.5,
+        -27.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Interior_Light4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Interior_Light.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Interior_Light.fbx",
+      "position": [
+        16.0,
+        1.5,
+        -39.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_02.fbx",
+      "position": [
+        40.0,
+        1.0,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_15",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_01.fbx",
+      "position": [
+        42.5,
+        0.5,
+        -44.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_16",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_03.fbx",
+      "position": [
+        48.0,
+        1.0,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_17",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_04.fbx",
+      "position": [
+        44.5,
+        1.0,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_18",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_05.fbx",
+      "position": [
+        46.5,
+        1.0,
+        -44.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Drone_19",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Drone_06.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Drone_06.fbx",
+      "position": [
+        5.0,
+        1.5,
+        -37.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_FootBridge2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_FootBridge.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_FootBridge.fbx",
+      "position": [
+        54.0,
+        1.0,
+        -14.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageBag_7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageBag_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageBag_02.fbx",
+      "position": [
+        40.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageBag_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageBag_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageBag_01.fbx",
+      "position": [
+        39.0,
+        0.19999695,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageCan_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageCan_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageCan_01.fbx",
+      "position": [
+        -3.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageCan_14",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageCan_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageCan_02.fbx",
+      "position": [
+        -2.0,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageCan_15",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageCan_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageCan_03.fbx",
+      "position": [
+        -0.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_GarbageCan_16",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_GarbageCan_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_GarbageCan_04.fbx",
+      "position": [
+        -6.0,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Ramp2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Ramp.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Ramp.fbx",
+      "position": [
+        34.5,
+        0.0,
+        -1.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_RoadLamp_31",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_RoadLamp_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_RoadLamp_01.fbx",
+      "position": [
+        8.5,
+        0.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_RoadLamp_47",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_RoadLamp_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_RoadLamp_02.fbx",
+      "position": [
+        4.5,
+        0.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_RoadLamp_62",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_RoadLamp_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_RoadLamp_03.fbx",
+      "position": [
+        1.0,
+        0.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_RoadLamp_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_RoadLamp_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_RoadLamp_04.fbx",
+      "position": [
+        11.0,
+        0.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Satellite_23",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Satellite_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Satellite_01.fbx",
+      "position": [
+        63.0,
+        1.0,
+        13.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Satellite_24",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Satellite_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Satellite_02.fbx",
+      "position": [
+        49.5,
+        0.0,
+        -4.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Satellite_25",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Satellite_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Satellite_03.fbx",
+      "position": [
+        66.5,
+        1.0,
+        12.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Satellite_26",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Satellite_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Satellite_04.fbx",
+      "position": [
+        69.5,
+        1.0,
+        12.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Satellite_27",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Satellite_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Satellite_05.fbx",
+      "position": [
+        72.0,
+        1.0,
+        11.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Station2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Station.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Station.fbx",
+      "position": [
+        83.5,
+        0.0,
+        62.500015
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Column_5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Column_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Column_01.fbx",
+      "position": [
+        81.5,
+        2.0,
+        36.800003
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Column_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Column_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Column_02.fbx",
+      "position": [
+        89.0,
+        2.0,
+        36.800003
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railroad_Middle41",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railroad_Middle.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railroad_Middle.fbx",
+      "position": [
+        75.5,
+        2.0,
+        22.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railroad_a12",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railroad_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railroad_a.fbx",
+      "position": [
+        84.0,
+        2.0,
+        22.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railroad_b",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railroad_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railroad_b.fbx",
+      "position": [
+        78.5,
+        2.0,
+        22.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railroad_c",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railroad_c.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railroad_c.fbx",
+      "position": [
+        81.5,
+        2.0,
+        22.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Railroad_Corner9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Railroad_Corner.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Railroad_Corner.fbx",
+      "position": [
+        87.0,
+        2.0,
+        22.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train.fbx",
+      "position": [
+        73.5,
+        3.5,
+        23.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Elevator_a5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Elevator_a.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Elevator_a.fbx",
+      "position": [
+        63.0,
+        1.0,
+        23.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Elevator_b5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Elevator_b.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Elevator_b.fbx",
+      "position": [
+        65.0,
+        0.0,
+        23.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Train_Fence",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Train_Fence.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Train_Fence.fbx",
+      "position": [
+        56.5,
+        0.0,
+        -36.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Ticket_Gate_10",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Ticket_Gate_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Ticket_Gate_02.fbx",
+      "position": [
+        60.5,
+        0.0,
+        -36.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Ticket_Gate_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Ticket_Gate_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Ticket_Gate_01.fbx",
+      "position": [
+        58.5,
+        0.0,
+        -36.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Electric_Box_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Electric_Box_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Electric_Box_01.fbx",
+      "position": [
+        21.0,
+        2.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Electric_Box_7",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Electric_Box_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Electric_Box_02.fbx",
+      "position": [
+        27.5,
+        2.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Electric_Car_Billboard2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Electric_Car_Billboard.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Electric_Car_Billboard.fbx",
+      "position": [
+        24.0,
+        0.0,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Electric_System8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Electric_System.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Electric_System.fbx",
+      "position": [
+        77.0,
+        1.0,
+        13.000015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Camera_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Camera_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Camera_01.fbx",
+      "position": [
+        31.0,
+        1.0,
+        -39.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Camera_9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Camera_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Camera_02.fbx",
+      "position": [
+        29.0,
+        2.0,
+        -39.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_BulletinBoard3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_BulletinBoard.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_BulletinBoard.fbx",
+      "position": [
+        33.5,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_Park_System8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_Park_System.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_Park_System.fbx",
+      "position": [
+        73.0,
+        0.5,
+        -13.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_Wash_Machine3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_Wash_Machine.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_Wash_Machine.fbx",
+      "position": [
+        85.5,
+        0.5,
+        12.500015
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Car_Battery9",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Car_Battery.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Car_Battery.fbx",
+      "position": [
+        36.0,
+        0.5,
+        -40.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Tree_29",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Tree_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Tree_01.fbx",
+      "position": [
+        -51.5,
+        0.0,
+        -30.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Tree_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Tree_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Tree_02.fbx",
+      "position": [
+        -51.5,
+        0.0,
+        -35.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Umbrella_4",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Umbrella_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Umbrella_02.fbx",
+      "position": [
+        -9.0,
+        0.5,
+        -21.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Umbrella3",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Umbrella.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Umbrella.fbx",
+      "position": [
+        -13.5,
+        0.5,
+        -21.5
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cat_5",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cat_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cat_01.fbx",
+      "position": [
+        -25.0,
+        0.72,
+        -47.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cat_6",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cat_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cat_02.fbx",
+      "position": [
+        -24.5,
+        0.7200012,
+        -47.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_CyberHead2",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_CyberHead.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_CyberHead.fbx",
+      "position": [
+        66.5,
+        0.0,
+        3.800003
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Cloud_01",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cloud_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cloud_01.fbx",
+      "position": [
+        -22.899994,
+        2.449997,
+        -29.699997
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        0.50000024,
+        0.5,
+        0.50000024
+      ]
+    },
+    {
+      "name": "SM_Cloud_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cloud_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cloud_02.fbx",
+      "position": [
+        -18.700012,
+        1.5,
+        -29.449997
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        0.50000024,
+        0.5,
+        0.50000024
+      ]
+    },
+    {
+      "name": "SM_Cloud_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cloud_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cloud_03.fbx",
+      "position": [
+        -9.200012,
+        1.800003,
+        -30.0
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        0.50000024,
+        0.5,
+        0.50000024
+      ]
+    },
+    {
+      "name": "SM_Cloud_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Cloud_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Cloud_04.fbx",
+      "position": [
+        -13.799988,
+        1.5999908,
+        -29.75
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        0.50000024,
+        0.5,
+        0.50000024
+      ]
+    },
+    {
+      "name": "SM_Gate_8",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/SM_Gate_01.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Props/SM_Gate_01.fbx",
+      "position": [
+        62.299988,
+        1.0,
+        36.40001
+      ],
+      "rotation": [
+        -0.0,
+        0.7071068,
+        -0.0,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SK_Character_07",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_07.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_07.fbx",
+      "position": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_04",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_04.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_04.fbx",
+      "position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_11",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_11.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_11.fbx",
+      "position": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_05",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_05.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_05.fbx",
+      "position": [
+        8.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_02",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_02.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_02.fbx",
+      "position": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SK_Character_03",
+      "prefab": "Assets/LeartesStudios/LowPolyCyberpunkCity/Built_in/Art/Prefabs/Characters/SK_Character_03.prefab",
+      "fbx": "/Users/carmenmak/My project/BlenderScripts/CyberpunkCity/Assets/LeartesStudios/LowPolyCyberpunkCity/HDRP/Art/Meshes/Characters/SK_Character_03.fbx",
+      "position": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}
